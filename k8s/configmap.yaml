@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: devops-config
+
+data:
+  APP_NAME: "AWS DevOps CI/CD Application"
+  ENVIRONMENT: "development"
